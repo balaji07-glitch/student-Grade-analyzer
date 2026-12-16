@@ -1,0 +1,6 @@
+{
+  "name": "Student Grade Analyzer",
+  "description": "Smart Academic Performance & Analytics Platform built with Python, Streamlit, Plotly, and Pandas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
